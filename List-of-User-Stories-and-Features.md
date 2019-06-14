@@ -22,3 +22,5 @@
 **_11._** As a user I would like the metadata that I attach to my images to be compressed to optimize the storage space that my data occupies.
 ***
 **_12._** As a user I would like my images to be stored in a safe space and protected against possible system losses.
+***
+**_13_** As a user I want to be able to log onto the server with my own personal ID when managing data in the server so I can know if myself or others were responsible for changes in the data.
