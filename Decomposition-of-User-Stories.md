@@ -42,3 +42,7 @@
 12.1. Implement a RAID 5<br/>
 12.1. Create a method to receive the image as a string <br/>
 12.2. Apply the regular RAID 5 steps to store data<br/>
+***
+13.1. Store the ID in the GUI
+13.2. Send the ID to the server
+13.3. Register the ID in the server
