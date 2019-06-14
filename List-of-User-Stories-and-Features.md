@@ -1,6 +1,6 @@
-**_1._** As a user I would like to upload my images to have a personal collection.
+**_1._** As a user, I would like the system to support the jpg and png formats in order to use the images I already have.
 ***
-**_2._** As a user, I would like the system to support the jpg and png formats in order to use the images I already have.
+**_2._** As a user I would like to upload my images to have a personal collection.
 ***
 **_3._** As a user I would like to specify a gallery an image when I upload it to feel organized.
 ***
