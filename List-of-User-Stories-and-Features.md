@@ -23,4 +23,4 @@
 ***
 **_12._** As a user I would like my images to be stored in a safe space and protected against possible system losses.
 ***
-**_13_** As a user I want to be able to log onto the server with my own personal ID when managing data in the server so I can know if myself or others were responsible for changes in the data.
+**_13._** As a user I want to be able to log onto the server with my own personal ID when managing data in the server so I can know if myself or others were responsible for changes in the data.
