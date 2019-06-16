@@ -1,2 +1,10 @@
 ## Huffman Coding
 
+The algorithm is divided in a compression and decompression method.
+Since this Huffman is implemented to work on the storage of the database, and this last is manipulated in the server as a mere string, the algorithm is implemented to compress a string.
+In the compression method a string is received for processing, the first step executed is to create a unordered map with pairs type characters and integers, then the string is traversed counting and registering the times each character appears.
+Once the counting is finished, a basic structure Node is used, this struct has the following members: a char variable, a integer frequency, and left/right pointers to other Nodes.
+A priority queue is created, and for each char/frequency pair a node is created and pushed into it, with the left/right pointers as null.
+Next, the idea is to build a tree out of the queue, so while the size of the queue is not one (the root) the nodes with the lowest frequency are set as the left and right pointers of a new node that has his frequency as the sum of both, and this new node is push to the queue.
+When the queue gets out of the while loop, it means that a root has being created and all nodes are nested in a way into others.
+
