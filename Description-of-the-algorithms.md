@@ -22,3 +22,10 @@ Once the codes are possessed, the input string is traversed once more and for ea
 ## Huffman Decompression
 
 For the decompression, having the compressed string and the KeyValue list mentioned above, the string's very first cero/one is stored and looked up if it matches to any value in the KeyValue list. If a match is found, his respective key is concatenated for the result and the part of the string is cut from the original, if not, the amout of zero/ones is increased by one and the above procedure of looking for matches is repeated. This if/else process is loop until the compressed string is empty, hence, the original string is fully concatenated and restored.
+
+
+***
+
+## Rebuild Lost Disk
+
+For rebuilding the a lost disk on our the RAID 5 the first thing that is need is to know which disk failed. For doing this the RAID manager checks which disk cannot be aopened, after knowing wich disk cannot be accessed the manager creates it. Now we have to know how many files were on the disk at the time it failed and which files were. For doing the first the manager already has a counter for the amount of images stored on the RAID, and because there is only a singe image file per disk the amount of images stored on the disk is the same as the amount of files on each disk, therefore the amount of files lost. Then we have to know which part was lost from each image, for doing this we simply check  if the parity of the image was stored on the failed disk. We do this beacuse on each disk there can be either the part from that disk, for example the image MOON could have stored on the disk E eaither MOONe or MOONp, from parity, and if it were the disk B it could have MOONb or MOONp. When we know if the parity was outside of the lost disk or inside we simple created the lost file by using the same method we previously used for calculating the parity. And know the lost disk is rebuilt.
