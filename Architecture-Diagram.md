@@ -1,1 +1,1 @@
-.
+![](https://github.com/jonDorito/TheIndestructibleLibrary/blob/master/WikiResources/Architecture%20Diagram.png).
