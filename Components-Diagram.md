@@ -1,1 +1,1 @@
-.
+![](https://github.com/jonDorito/TheIndestructibleLibrary/blob/master/WikiResources/Component%20Diagram.png)
