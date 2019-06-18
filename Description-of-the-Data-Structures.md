@@ -10,9 +10,6 @@ Bassically the client make local changes to a copy of the last version of the da
 
 The rollback implementation is implemented in a very basic way, it just swaps the current with the previous, updates the JSON files and returns the new current.
 
-
-***
-
 ## RAID
 
 On this project we used a RAID 5 arrangement with five disks to store images. The RAID was managed by the RAID manager, with it we could store, get and delete images from the RAID 5, using only a single ID as a string. To save an image we took the image file, as a string, and divided it in four equal parts, and with this parts we calculated the parity file using XOR, after we have the four parts and the parity part we put them on the disks, always trying to have the least amount of parity files on each disk, we did this by rotating where the parity was stored for the different images. To get an image what we do is to search throught the disks for the parts of the image wanted and combine them and return the combined files to the user. The delete works on a similar way, it searches for the parts of the image, including parity, and deletes all of them. 
