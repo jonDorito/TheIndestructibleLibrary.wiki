@@ -1,1 +1,1 @@
-.
+https://github.com/jonDorito/TheIndestructibleLibrary/blob/master/WikiResources/Class%20Diagram.png
